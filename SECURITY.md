@@ -37,4 +37,4 @@ Xenith does not currently operate a paid bug bounty program. We are grateful for
 
 ## How Xenith protects your data
 
-For a summary of the technical and organizational measures we use — encryption, infrastructure, access controls, and application security — see the full [Security Policy](https://xenith.life/security) on the live site.
+For a summary of the technical and organizational measures we use, including encryption, infrastructure, access controls, and application security, see the full [Security Policy](https://xenith.life/security) on the live site.

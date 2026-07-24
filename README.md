@@ -6,7 +6,7 @@
 
 **The all-in-one Life OS for intentions, focus & growth**
 
-Xenith is a free platform for deliberate living — plan your intentions, run focus sessions, manage projects, and track growth across every dimension of your life.
+Xenith is a free platform for deliberate living. Plan your intentions, run focus sessions, manage projects, and track growth across every dimension of your life.
 
 [Live Site](https://xenith.life/) · [Articles](https://xenith.life/articles) · [Follow @xenithlife](https://x.com/xenithlife)
 
@@ -16,11 +16,11 @@ Xenith is a free platform for deliberate living — plan your intentions, run fo
 
 ## About this repository
 
-This is Xenith's public project repository — it hosts our security disclosure policy, project information, and issue tracking. **The application source code is not in this repository** and is developed privately. If you're looking to file a bug, ask a question, or report a security issue, you're in the right place.
+This is Xenith's public project repository. It hosts our security disclosure policy, project information, and issue tracking. **The application source code is not in this repository** and is developed privately. If you're looking to file a bug, ask a question, or report a security issue, you're in the right place.
 
 ## What is Xenith?
 
-Most productivity apps are built to keep you coming back, not to make you better. Xenith is built around a calm daily dashboard instead: no streak counters designed to create anxiety, no gamification, no checkbox theater — just a clean, intentional system for running your day.
+Most productivity apps are built to keep you coming back, not to make you better. Xenith is built around a calm daily dashboard instead, with no streak counters designed to create anxiety, no gamification, and no checkbox theater. Just a clean, intentional system for running your day.
 
 | Feature | Description |
 |---|---|
@@ -29,13 +29,13 @@ Most productivity apps are built to keep you coming back, not to make you better
 | **Routine Builder** | Design morning, afternoon, and evening routines as ordered, checkable sequences. |
 | **Reflection Journal** | Structured end-of-day prompts with mood and energy tracking. |
 | **Project Workspace** | A distraction-free space for personal projects, notes, and linked focus time. |
-| **Life Dimensions** | Track eight areas of life — Health, Mind, Relationships, Work, Finances, Learning, Rest, and Purpose. |
-| **Insights Dashboard** | Trends across focus, intentions, mood, and life balance — not just today's snapshot. |
+| **Life Dimensions** | Track eight areas of life: Health, Mind, Relationships, Work, Finances, Learning, Rest, and Purpose. |
+| **Insights Dashboard** | Trends across focus, intentions, mood, and life balance, not just today's snapshot. |
 | **Mind Tools** | Daily gratitude logging and structured, CBT-inspired thought audits. |
 | **Habit Tracking** | Frequency and completion tracking with a 90-day heat map instead of fragile streaks. |
 | **Growth Tracker** | Map skills you're developing and log evidence of progress over time. |
 
-Core life tracking is free to use — see [xenith.life](https://xenith.life/) for current plans.
+Core life tracking is free to use. See [xenith.life](https://xenith.life/) for current plans.
 
 ## Reporting a security issue
 
