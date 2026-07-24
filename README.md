@@ -1,6 +1,8 @@
 <div align="center">
 
-# ✦ Xenith ✦
+<img src="https://xenith.life/apple-touch-icon.png" alt="Xenith" width="96" height="96" />
+
+# Xenith
 
 **The all-in-one Life OS for intentions, focus & growth**
 
