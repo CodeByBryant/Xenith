@@ -2,75 +2,64 @@
 
 # ✦ Xenith ✦
 
-**Discipline · Intention · Execution**
+**The all-in-one Life OS for intentions, focus & growth**
 
-A minimalist productivity platform for students and young professionals who are done drifting.
+Xenith is a free platform for deliberate living — plan your intentions, run focus sessions, manage projects, and track growth across every dimension of your life.
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/React_18-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)](https://supabase.com/)
-
-[Live Site](https://xenith.life/) · [Join the Waitlist](https://xenith-life/#waitlist) · [Follow @xenithlife](https://x.com/xenithlife)
+[Live Site](https://xenith.life/) · [Articles](https://xenith.life/articles) · [Follow @xenithlife](https://x.com/xenithlife)
 
 </div>
 
 ---
 
+## About this repository
+
+This is Xenith's public project repository — it hosts our security disclosure policy, project information, and issue tracking. **The application source code is not in this repository** and is developed privately. If you're looking to file a bug, ask a question, or report a security issue, you're in the right place.
+
 ## What is Xenith?
 
-Most productivity apps are engineered to keep you coming back — not to make you better. Xenith is built differently. No streaks designed to create anxiety. No gamification or confetti. No checkbox theater. Just a clean, intentional system that compounds over time.
-
-Xenith is for people who are serious about execution. Set intentions, track your life across every dimension, do the deep work, and reflect with honesty. That's the loop.
-
----
-
-## Features
+Most productivity apps are built to keep you coming back, not to make you better. Xenith is built around a calm daily dashboard instead: no streak counters designed to create anxiety, no gamification, no checkbox theater — just a clean, intentional system for running your day.
 
 | Feature | Description |
 |---|---|
-| **Daily Intentions** | Purpose-driven planning. Every action connects to your larger goals — or it doesn't belong. |
-| **Life Dimensions** | Track 8 key areas of life with a radar chart. See exactly where you're thriving and where you're slipping. |
-| **Focus Studio** | Deep-work sessions with energy tracking. Custom durations, distraction logging, and Pomodoro built-in. |
-| **Reflection** | Daily and weekly reviews that actually challenge you to grow. |
-| **Growth Path** | Build the six core traits: Discipline, Focus, Consistency, Endurance, Insight, and Resolve. |
-| **Insights** | Pattern recognition across your data. Understand your tendencies. Optimize ruthlessly. |
+| **Daily Intentions** | Commit to up to three priorities each morning, tagged to a life dimension and reviewed at day's end. |
+| **Focus Timer** | Timed deep-work sessions with ambient audio and automatic session logging. |
+| **Routine Builder** | Design morning, afternoon, and evening routines as ordered, checkable sequences. |
+| **Reflection Journal** | Structured end-of-day prompts with mood and energy tracking. |
+| **Project Workspace** | A distraction-free space for personal projects, notes, and linked focus time. |
+| **Life Dimensions** | Track eight areas of life — Health, Mind, Relationships, Work, Finances, Learning, Rest, and Purpose. |
+| **Insights Dashboard** | Trends across focus, intentions, mood, and life balance — not just today's snapshot. |
+| **Mind Tools** | Daily gratitude logging and structured, CBT-inspired thought audits. |
+| **Habit Tracking** | Frequency and completion tracking with a 90-day heat map instead of fragile streaks. |
+| **Growth Tracker** | Map skills you're developing and log evidence of progress over time. |
+
+Core life tracking is free to use — see [xenith.life](https://xenith.life/) for current plans.
+
+## Reporting a security issue
+
+Please see [SECURITY.md](./SECURITY.md) or our live [Responsible Disclosure Policy](https://xenith.life/responsible-disclosure) for how to report a vulnerability. We welcome good-faith research and will not pursue legal action against researchers who follow that policy.
+
+## Legal & policies
+
+The canonical, always-current versions of our policies live on the site:
+
+- [Privacy Policy](https://xenith.life/privacy)
+- [Terms of Service](https://xenith.life/terms)
+- [Security Policy](https://xenith.life/security)
+- [Responsible Disclosure Policy](https://xenith.life/responsible-disclosure)
+- [Data Retention & Deletion](https://xenith.life/data-retention)
+- [Cookies & Tracking](https://xenith.life/cookies)
+
+## Contact
+
+- General support: support@xenith.life
+- Security reports: security@xenith.life
+- Legal: legal@xenith.life
+
+## About
+
+Xenith is an independent, self-funded product founded by [Bryant Ejorh](https://github.com/CodeByBryant) in April 2026, and is a product of Aperion Labs, LLC.
 
 ---
 
-## Tech Stack
-
-- **Framework** — [React 18](https://react.dev/) with [TypeScript](https://www.typescriptlang.org/)
-- **Build Tool** — [Vite](https://vitejs.dev/)
-- **Styling** — [Tailwind CSS](https://tailwindcss.com/) + [shadcn/ui](https://ui.shadcn.com/) (Radix UI primitives)
-- **Animations** — [Framer Motion](https://www.framer.com/motion/)
-- **Backend / Auth / DB** — [Supabase](https://supabase.com/)
-- **Data Fetching** — [TanStack Query](https://tanstack.com/query)
-- **Forms & Validation** — [React Hook Form](https://react-hook-form.com/) + [Zod](https://zod.dev/)
-- **Routing** — [React Router v6](https://reactrouter.com/)
-- **Deployment** — [Vercel](https://vercel.com/)
-- **Testing** — [Vitest](https://vitest.dev/) + [Testing Library](https://testing-library.com/)
-
-## Pricing
-
-| | Free | Pro |
-|---|:---:|:---:|
-| Daily intentions | Up to 3 | Unlimited |
-| Life dimensions tracking | ✓ | ✓ |
-| Custom focus durations | — | ✓ |
-| Distraction logging | — | ✓ |
-| Reflection & mood tracking | ✓ | ✓ |
-| Unlimited routines | — | ✓ |
-| Full analytics history | — | ✓ |
-| Data export | — | ✓ |
-| **Price** | **$0** | **$4.99/mo** _(or $3.49/mo billed annually)_ |
-
-Currently in **free beta** — no credit card required.
-
----
-
-## Legal
-
-© 2026 Xenith. All rights reserved. Built for the ambitious. By the ambitious.
-
+© 2026 Xenith, a product of Aperion Labs, LLC. All rights reserved.
