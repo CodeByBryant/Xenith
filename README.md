@@ -20,7 +20,7 @@ This is Xenith's public project repository. It hosts our security disclosure pol
 
 ## What is Xenith?
 
-Most productivity apps are built to keep you coming back, not to make you better. Xenith is built around a calm daily dashboard instead, with no streak counters designed to create anxiety, no gamification, and no checkbox theater. Just a clean, intentional system for running your day.
+Most productivity apps are built to keep you coming back, not to make you better. Xenith is built around a calm daily dashboard instead, with no guilt trips and no checkbox theater. Just a clean, intentional system for running your day.
 
 | Feature | Description |
 |---|---|
@@ -32,7 +32,7 @@ Most productivity apps are built to keep you coming back, not to make you better
 | **Life Dimensions** | Track eight areas of life: Health, Mind, Relationships, Work, Finances, Learning, Rest, and Purpose. |
 | **Insights Dashboard** | Trends across focus, intentions, mood, and life balance, not just today's snapshot. |
 | **Mind Tools** | Daily gratitude logging and structured, CBT-inspired thought audits. |
-| **Habit Tracking** | Frequency and completion tracking with a 90-day heat map instead of fragile streaks. |
+| **Habit Tracking** | Frequency and completion tracking with a 90-day heat map. |
 | **Growth Tracker** | Map skills you're developing and log evidence of progress over time. |
 
 Core life tracking is free to use. See [xenith.life](https://xenith.life/) for current plans.
